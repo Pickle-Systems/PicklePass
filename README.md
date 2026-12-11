@@ -1,258 +1,86 @@
-# 🥒 PicklePass
+# PicklePass
 
-### 🔐 A simple, private password manager for Windows
+A password manager for Windows.
 
-**PicklePass** is a lightweight password manager built by **Pickle Systems**. It gives you a simple way to organize and manage your passwords and sensitive information on your Windows PC.
+PicklePass helps you keep saved account credentials and TOTP authentication codes organized in one desktop application. It is developed by [Pickle Systems](https://github.com/Pickle-Systems).
 
-No complicated setup. No unnecessary clutter. Just PicklePass.
+- **Website:** https://pickle-systems.github.io/PicklePass/
+- **Download:** [Latest Windows release](../../releases/latest)
+- **License:** GNU General Public License v3.0
 
-**Official website:** https://pickle-systems.github.io/PicklePass/  
-**Developer:** [Pickle Systems](https://pickle-systems.github.io/)
+## Download and get started
 
-<p align="center">
+PicklePass is distributed as a Windows 64-bit standalone ZIP package.
 
-**⭐ If you like PicklePass, consider giving the repository a star! ⭐**
+1. Open the [Releases page](../../releases/latest).
+2. Download the latest `PicklePass-Win64-Standalone.zip` package.
+3. Extract the ZIP file.
+4. Open the PicklePass application.
+5. Follow the setup instructions shown by the app.
 
-A star helps support the project and lets us know you'd like to see PicklePass continue to grow.
+PicklePass does not use a traditional Windows installer. The application uses standard Windows locations for its application data.
 
-</p>
+## Features
 
----
+### Passwords and accounts
 
-## 📥 Download PicklePass
+- Save account credentials
+- View and organize saved entries
+- Edit existing entries
+- Remove entries you no longer need
 
-### 🪟 Windows 64-bit
+### TOTP codes
 
-**[⬇️ Download PicklePass for Windows](../../releases/latest)**
+PicklePass supports Time-Based One-Time Password (TOTP) codes for services that use authenticator-app codes.
 
-The latest release includes the Windows 64-bit standalone package.
+- Store TOTP secrets with account information
+- Generate time-based codes
+- Refresh codes as they expire
+- Copy a generated code when needed
 
-**Latest package:**
+**Keep TOTP secrets private.** Anyone who obtains a TOTP secret may be able to generate codes for that account.
 
-`PicklePass-Win64-Standalone.zip`
+## Privacy and security
 
-### 🚀 Getting Started
+PicklePass is designed for local use and does not require a cloud account to use the application. Password data is handled locally by the app.
 
-1. Download the latest ZIP from the **Releases** page.
-2. Extract the ZIP file.
-3. Open the PicklePass application.
-4. Follow the setup instructions.
-5. Start managing your passwords.
+The source code is available for inspection. However, open-source availability alone is not a security audit or a guarantee that software is free of vulnerabilities.
 
-> **Note:** PicklePass does not use a traditional Windows installer. The standalone package is still a non-portable application and uses standard Windows locations for its application data.
+Only download PicklePass from the [official GitHub Releases page](../../releases/latest). Do not share passwords, TOTP secrets, or recovery codes in bug reports.
 
----
+## System requirements
 
-# ✨ Features
+- 64-bit Windows
 
-## 🔐 Password Management
+The latest release notes may include additional information about compatibility and known issues.
 
-Keep your passwords organized in one convenient application.
+## Need help?
 
-* 🔑 Store passwords and credentials
-* 📋 Quickly access saved information
-* 🗂️ Keep your credentials organized
-* ✏️ Edit and manage saved entries
-* 🗑️ Remove entries you no longer need
+If something is not working, [open an issue](../../issues/new). Include:
 
-## 🛡️ Privacy Focused
+- PicklePass version
+- Windows version
+- What you were doing
+- What happened and what you expected
+- Steps to reproduce the problem
+- Relevant error messages or screenshots
 
-PicklePass is designed with privacy in mind.
+Please remove passwords, TOTP secrets, and other sensitive information before posting.
 
-Your password information is intended to stay under your control rather than requiring a cloud account or online password-storage service.
+## Suggestions and contributions
 
-## 🖥️ Built for Windows
+Ideas and contributions are welcome. You can [open an issue](../../issues/new) to report a problem or suggest a feature.
 
-PicklePass currently targets **64-bit Windows**.
+Before making a large change, consider opening an issue first so the idea can be discussed.
 
-* 🪟 Windows 64-bit support
-* ⚡ Lightweight application
-* 🚀 Fast startup
-* 📦 No traditional installer required
-* 📁 Uses standard Windows application-data locations
+## About Pickle Systems
 
-## 🎨 Simple Interface
+PicklePass is developed by **Pickle Systems**.
 
-Password managers shouldn't feel complicated.
+- [Pickle Systems website](https://pickle-systems.github.io/)
+- [Pickle Systems on GitHub](https://github.com/Pickle-Systems)
+- [PickleAI](https://pickle-systems.github.io/PickleAI/)
 
-PicklePass focuses on keeping the experience clean and straightforward so you can get to the information you need without unnecessary distractions.
+## License
 
----
-
-# 🥒 Why PicklePass?
-
-There are plenty of password managers out there.
-
-PicklePass is built for people who want something **simple, lightweight, and easy to understand**.
-
-### Simple
-
-No overwhelming collection of features. PicklePass focuses on the basics of managing your passwords.
-
-### Private
-
-PicklePass is designed around keeping your information under your control.
-
-### Lightweight
-
-A password manager shouldn't need to take over your computer.
-
-### Open Source
-
-PicklePass is released under the **GNU General Public License v3.0**.
-
-You can inspect the source code, contribute improvements, report problems, and help make the project better.
-
----
-
-# 🔢 TOTP Authentication
-
-PicklePass supports **Time-Based One-Time Password (TOTP)** authentication, allowing you to store and use two-factor authentication codes alongside your account credentials.
-
-### ✨ Features
-
-* 🔐 Store TOTP secrets with your account information
-* 🔢 Generate time-based authentication codes
-* ⏱️ Codes automatically refresh as they expire
-* 📋 Quickly copy generated codes when needed
-* 🛡️ Keep your TOTP information together with your credentials
-
-TOTP codes provide an additional layer of protection when signing in to services that support two-factor authentication.
-
-> **⚠️ Important:** Protect your TOTP secrets just like your passwords. Anyone with access to a TOTP secret may be able to generate authentication codes for the associated account.
-
----
-
-# 🛠️ Development
-
-PicklePass is actively being developed by **Pickle Systems**.
-
-The project may change significantly as new features, improvements, and security enhancements are introduced.
-
-If you're interested in the development of PicklePass, you can explore the source code and follow the project here on GitHub.
-
----
-
-# 💡 Feature Requests
-
-Have an idea that would make PicklePass better?
-
-We'd love to hear it.
-
-Open an issue with:
-
-* 💡 Your feature idea
-* 🎯 Why you think it would be useful
-* 📝 How you think it could work
-* 📌 Any examples or references that might help
-
-Good feature requests help shape the future of PicklePass.
-
----
-
-# 🐛 Bug Reports
-
-Found something that isn't working correctly?
-
-Please open an issue and include:
-
-* 🪟 Windows version
-* 🥒 PicklePass version
-* 📝 What happened
-* 🔄 Steps to reproduce the problem
-* 📷 Screenshots, if applicable
-* 📋 Any relevant error messages
-
-The more information you provide, the easier it is to investigate the problem.
-
----
-
-# 🤝 Contributing
-
-Contributions are welcome!
-
-Whether you want to fix a bug, improve the interface, add a feature, improve documentation, or suggest an idea, your contribution can help make PicklePass better.
-
-Before making major changes, consider opening an issue first so the proposed change can be discussed.
-
----
-
-# ⭐ Support PicklePass
-
-If PicklePass is useful to you, there are a few easy ways to support the project.
-
-### ⭐ Star the repository
-
-A GitHub star is one of the easiest ways to support PicklePass.
-
-It helps the project get noticed and shows that people are interested in its development.
-
-### 🐛 Report bugs
-
-Found a problem? Let us know.
-
-Bug reports help improve future releases.
-
-### 💡 Suggest features
-
-Have an idea? Open an issue and tell us what you'd like to see.
-
-### 📢 Share PicklePass
-
-Know someone looking for a simple Windows password manager?
-
-Share the project with them!
-
----
-
-# 🔒 Security
-
-Security is a core part of PicklePass.
-
-PicklePass is designed to help you keep your password information protected and under your control. The project is open source, allowing the implementation to be reviewed and improved by the community.
-
-### 🛡️ Security 
-
-* 🔐 Password data is handled locally by the application.
-* ☁️ PicklePass does not require a cloud account to use the application.
-* 🔍 The source code is publicly available for inspection.
-* 🧩 Security improvements and fixes may be included in future releases.
-
-
-> ⚠️ **Important:** Only download PicklePass from the official GitHub Releases page. Avoid unofficial or modified builds from third-party websites.
-
-Always verify that you are downloading the correct PicklePass release before opening the files.
-
-### 🚨 Reporting a Problem
-
-If you encounter an issue with a downloaded release, please include:
-
-* The PicklePass version
-* Your Windows version
-* A description of the issue
-* Steps to reproduce the problem
-* Relevant error messages or screenshots
-
-Please do not include passwords, personal information, or other sensitive data in reports.
-
----
-
-# 📜 License
-
-PicklePass is licensed under the:
-
-**GNU General Public License v3.0 (GPLv3)**
-
----
-
-# 🥒 PicklePass
-
-**Simple. Private. Pickled.**
-
-<p align="center">
-
-### ⭐ Star the repository if you like PicklePass!
-
-**[⬇️ Download the Latest Release](../../releases/latest)**
-
-</p>
+PicklePass is licensed under the [GNU General Public License v3.0 (GPLv3)](LICENSE).
